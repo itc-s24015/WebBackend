@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dc7e8c5a-fb9f-48de-b486-831850eeb134" name="変更" comment="chpatre02">
+      <change afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/pnpm-workspace.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/postcss.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../s24WebBackend/express-app/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../s24WebBackend/express-app/pnpm-lock.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../s24WebBackend/express-app/src/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../s24WebBackend/express-app/tsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.idea/.name" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.idea/.name" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.idea/node-app.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.idea/node-app.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.idea/s24WebBackend.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.idea/s24WebBackend.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/pnpm-lock.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/pnpm-lock.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/app.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/app.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/async_app.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/async_app.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/data_item.pug" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/data_item.pug" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/index.pug" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/index.pug" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/other.pug" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/other.pug" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/src/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/src/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../s24WebBackend/node-app/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/../s24WebBackend/ex-gen-app/tsconfig.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../s24WebBackend" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "itc-s24015"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:itc-s24015/s24WebBackend.git",
+    "accountId": "cd83ac97-95d4-449e-8e0b-52fdd696b9e0"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="34j7eqwn6wfagHpFctjeuVGfLMb" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "/home/kanata/WebstormProjects/WebBackend/s24WebBackend/ex-gen-app/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/../s24WebBackend/node-app" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-WS-252.27397.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="デフォルトタスク">
+      <changelist id="dc7e8c5a-fb9f-48de-b486-831850eeb134" name="変更" comment="" />
+      <created>1761715225518</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761715225518</updated>
+      <workItem from="1761715226593" duration="3791000" />
+    </task>
+    <task id="LOCAL-00001" summary="chpatre02">
+      <option name="closed" value="true" />
+      <created>1761715990348</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761715990348</updated>
+    </task>
+    <task id="LOCAL-00002" summary="chpatre02">
+      <option name="closed" value="true" />
+      <created>1761716006750</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761716006750</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="chpatre02" />
+    <option name="LAST_COMMIT_MESSAGE" value="chpatre02" />
+  </component>
+</project>
